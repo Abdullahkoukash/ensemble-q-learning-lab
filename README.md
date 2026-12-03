@@ -13,15 +13,6 @@ In MountainCar, following a different randomly chosen head each episode helped e
 
 The animation advances through the 21 saved evaluations. Each point averages ten seeds, with 20 evaluation episodes per seed. [Static chart](docs/figures/mountaincar.png) · [Single-head-policy CSV](results/MountainCar-v0/500.0K/Custom_DQN_10qh_64x64_sh_bp0.5/Validation_Results/mean.csv) · [Joint-policy CSV](results/MountainCar-v0/500.0K/Custom_DQN_10qh_64x64_bp0.5/Validation_Results/mean.csv) · [Strict-update CSV](results/MountainCar-v0/500.0K/strict/Custom_DQN_10qh_64x64_bp0.5_strict/Validation_Results/mean.csv)
 
-## Two agents in action
-
-| MountainCar | Taxi |
-| :---: | :---: |
-| ![Car swings left to build momentum, then climbs to the flag](docs/figures/mountaincar-episode.gif) | ![Taxi picks up its passenger and drives to the destination](docs/figures/taxi-episode.gif) |
-| A momentum heuristic reaches the flag in 121 steps. | A tabular Q-learning agent completes the fare in 13 actions. |
-
-Both clips show complete example episodes (seed 42). The Taxi policy was trained separately for this demo. The benchmark curves above come from the ensemble experiments.
-
 ## What changes between agents?
 
 We compared a single-head DQN baseline with variants of Ensemble Bootstrapped Q-Learning (EBQL) on **MountainCar, LunarLander, Taxi, FrozenLake and CliffWalking**.
